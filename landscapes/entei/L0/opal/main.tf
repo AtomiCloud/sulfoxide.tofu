@@ -23,7 +23,7 @@ module "cluster" {
   instance_type = local.instance_type
 
   max_nodes = local.max
-  min_nodes = 1
+  min_nodes = 9
 }
 
 #####################

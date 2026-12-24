@@ -5,5 +5,5 @@ locals {
 
   k8s_version = "1.30"
   instance_type = "s-4vcpu-8gb"
-  max = 8
+  max = 9
 }
